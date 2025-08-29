@@ -8,9 +8,9 @@ import { Separator } from '@/components/ui/separator';
 import Image from 'next/image';
 
 const personalInfo = {
-  name: "Alex Doe",
-  title: "Full-Stack Software Engineer",
-  photoUrl: "https://picsum.photos/128/128",
+  name: "Robert Stewart",
+  title: "Software Developer",
+  photoUrl: "/updatedProfile.png",
   bio: "A passionate and creative full-stack developer with a knack for building beautiful, functional, and scalable web applications. Experienced in both front-end and back-end development, with a strong focus on user experience and clean code.",
   contact: {
     email: "alex.doe@email.com",
